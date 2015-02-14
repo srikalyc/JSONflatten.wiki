@@ -11,7 +11,7 @@ java -jar target/JSONflatten-1.0.jar path_to_json_file
 
 ### Sample input and output
 
-** Sample input** 
+**Sample input** 
 
 ```
  {
