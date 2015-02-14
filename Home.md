@@ -30,3 +30,7 @@ java -jar target/JSONflatten-1.0.jar path_to_json_file
  /c/0/a->1
  /c/1/b->2
 ```
+
+### Use cases
+1. Embed in shell scripts and use grep etc to extract very specific key values burried deep in JSON.
+2. XPath like way to extract json key values. 
